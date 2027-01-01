@@ -100,7 +100,7 @@ export function LienmarkDashboard() {
           <button className="nav-item" onClick={() => setNotice('Help center is coming soon.')}><CircleHelp size={17} strokeWidth={1.8} /><span>Help & support</span></button>
         </nav>
         <div className="sidebar-bottom">
-          <div className="network-card"><span className="network-dot" /><div><strong>Stellar Testnet</strong><small>Connected network</small></div><ArrowUpRightFromSquare size={14} /></div>
+          <div className="network-card"><span className="network-dot" aria-hidden="true" /><div><strong>Stellar Testnet</strong><small>Connected network</small></div><ArrowUpRightFromSquare size={14} /></div>
           <button className="profile-button" onClick={() => setNotice('Wallet connection is not configured in this design-stage preview.')}>
             <span className="avatar">AM</span><span className="profile-copy"><strong>Alex Morgan</strong><small>0x8F…2A91</small></span><MoreHorizontal size={18} />
           </button>
@@ -111,7 +111,7 @@ export function LienmarkDashboard() {
         <header className="topbar">
           <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="app-sidebar"><Menu size={20} /></button>
           <div className="breadcrumb"><span>Workspace</span><span className="crumb-slash">/</span><strong>{section}</strong></div>
-          <div className="topbar-actions"><span className="network-pill"><span className="network-dot" /> Testnet</span><button className="icon-button" aria-label="Notifications" onClick={() => setNotice('You’re all caught up.')}><Bell size={18} /><i aria-hidden="true" /></button><button className="help-button" aria-label="Help" onClick={() => setNotice('Help center is coming soon.')}><CircleHelp size={17} /></button></div>
+          <div className="topbar-actions"><span className="network-pill"><span className="network-dot" aria-hidden="true" /> Testnet</span><button className="icon-button" aria-label="Notifications" onClick={() => setNotice('You’re all caught up.')}><Bell size={18} /><i aria-hidden="true" /></button><button className="help-button" aria-label="Help" onClick={() => setNotice('Help center is coming soon.')}><CircleHelp size={17} /></button></div>
         </header>
         <div className="content-wrap">
           <div className="eyebrow"><span className="eyebrow-line" /> LIENMARK REGISTRY <span className="eyebrow-dot">·</span> TESTNET</div>
