@@ -77,6 +77,7 @@ export function LienmarkDashboard() {
 
   return (
     <main className="app-shell">
+      <a className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:shadow" href="#main-content">Skip to main content</a>
       <aside id="app-sidebar" className={`sidebar ${menuOpen ? 'sidebar-open' : ''}`}>
         <a className="brand" href="#overview" onClick={() => setSection('Overview')} aria-label="Lienmark home">
           <BrandMark /><span>lienmark</span><span className="brand-beta">TESTNET</span>
@@ -113,7 +114,7 @@ export function LienmarkDashboard() {
           <div className="breadcrumb"><span>Workspace</span><span className="crumb-slash">/</span><strong>{section}</strong></div>
           <div className="topbar-actions"><span className="network-pill"><span className="network-dot" aria-hidden="true" /> Testnet</span><button className="icon-button" aria-label="Notifications" onClick={() => setNotice('You’re all caught up.')}><Bell size={18} /><i aria-hidden="true" /></button><button className="help-button" aria-label="Help" onClick={() => setNotice('Help center is coming soon.')}><CircleHelp size={17} /></button></div>
         </header>
-        <div className="content-wrap">
+        <div id="main-content" className="content-wrap">
           <div className="eyebrow"><span className="eyebrow-line" /> LIENMARK REGISTRY <span className="eyebrow-dot">·</span> TESTNET</div>
           <div className="page-heading"><div><h1>{pageTitle}</h1><p>{pageSubtitle}</p></div><button className="wallet-button" onClick={() => setNotice('Wallet connection is not configured in this design-stage preview.')}><Wallet size={16} /> Connect wallet</button></div>
 
